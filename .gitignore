@@ -10,3 +10,8 @@ __pycache__/
 # Virtual environment
 .venv/
 venv/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
